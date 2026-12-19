@@ -70,9 +70,6 @@ Dastlabki EDA butun dataset asosida bajarilgan. KNN va Decision Tree parametrlar
 
 **Loyiha faqat ta’lim maqsadida yaratilgan. Model haqiqiy qo‘ziqorinlarning iste’mol uchun xavfsizligini aniqlash vositasi emas.**
 
-## Kasbiy yo‘nalish
-
-Loyihada shakllantirilgan statistik tahlil, ma’lumotlarni tayyorlash, model yaratish va baholash ko‘nikmalari kelgusida sanoat korxonalarida iqtisodiy ma’lumotlarni tahlil qilish, risklarni baholash va qarorlarni ma’lumotlar asosida qo‘llab-quvvatlash uchun asos bo‘lib xizmat qiladi. Ushbu loyiha sanoat ma’lumotlarida sinovdan o‘tkazilmagan.
 
 ## Muallif
 
