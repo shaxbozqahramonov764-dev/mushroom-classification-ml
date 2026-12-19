@@ -1,0 +1,9 @@
+pandas
+numpy
+matplotlib
+seaborn>=0.12
+scipy
+scikit-learn>=1.2
+joblib
+jinja2
+jupyter
